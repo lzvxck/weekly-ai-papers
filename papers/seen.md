@@ -24,3 +24,21 @@
 - `2607.27656` — 2026-08-03 — Looped Transformers with Source-Centered State Evolution
 - `2607.28308` — 2026-08-03 — Beyond Geometric Complementarity: Coherent Overlap in Sparse Mixture-of-Experts Routing
 - `2607.27680` — 2026-08-03 — Tight Sample Complexity for Low-Rank Adaptation: Matching Bounds and Rank Selection
+- `2608.04505` — 2026-08-10 — K-EXAONE 2.0 Technical Report
+- `2608.02181` — 2026-08-10 — Start Classifying: Categorical Critics for LLM Reinforcement Learning
+- `2608.06849` — 2026-08-10 — Autonomy-of-Heads: Data-Free Sparse Attention from Frozen Query-Key Geometry
+- `2608.05466` — 2026-08-10 — Recursive Synthesis for Long-Horizon Terminal Tasks
+- `2608.06310` — 2026-08-10 — RRC: Unlocking Generative Reward Models in LLM Reinforcement Learning via Ranking-Based Reward Construction
+- `2608.02867` — 2026-08-10 — BODHI: Do LLMs Branch Out and Discover Heterogeneous Inferences?
+- `2608.05987` — 2026-08-10 — AgentOPSD: Recursive Self-Distillation for Agentic Reinforcement Learning
+- `2608.07371` — 2026-08-10 — Trajectory-Relative Hindsight Distillation for Agentic Reinforcement Learning
+- `2608.03467` — 2026-08-10 — When Correct Solutions Repeat: Rarity-Aware Credit Redistribution for GRPO
+- `2608.04962` — 2026-08-10 — SpecRoll: Fast-Slow Verifier-Feedback Adaptation for Speculative Reinforcement Learning Rollouts
+- `2608.05409` — 2026-08-10 — Mood Matters: How Syntactic Sensitivity Undermines Safety Alignment
+- `2608.05045` — 2026-08-10 — Gradient Immunity: Null-Space Resistance to Malicious Fine-Tuning
+- `2608.02032` — 2026-08-10 — DART: Decoded Attention over Recurrent States for Efficient Long-Context Sequence Modeling
+- `2608.05872` — 2026-08-10 — MACRO: Markov Chain Routing of Transformer Layers
+- `2608.06628` — 2026-08-10 — Retrofitting Linear Attention into Diffusion Language Models
+- `2608.02689` — 2026-08-10 — Stuck on "A": Diagnosing and Repairing Interface Injury in Attention-to-KDA Linearization of a 0.6B Language Model
+- `2608.07323` — 2026-08-10 — Is SwiGLU's Open Positive Tail Necessary? Evidence from Closed-Tail Gating with MemGLU
+- `2608.02352` — 2026-08-10 — Qwen-CUA: Native Computer Use for (almost) Everything
