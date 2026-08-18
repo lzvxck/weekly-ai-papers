@@ -42,3 +42,31 @@
 - `2608.02689` — 2026-08-10 — Stuck on "A": Diagnosing and Repairing Interface Injury in Attention-to-KDA Linearization of a 0.6B Language Model
 - `2608.07323` — 2026-08-10 — Is SwiGLU's Open Positive Tail Necessary? Evidence from Closed-Tail Gating with MemGLU
 - `2608.02352` — 2026-08-10 — Qwen-CUA: Native Computer Use for (almost) Everything
+- `2608.16844` — 2026-08-17 — Proteus: Incremental Memory Activation for Long-Context Sequence Modeling
+- `2608.11669` — 2026-08-17 — Rubric Dropout: A Simple Way to Mitigate Reward Hacking in Rubric-as-Reward RL
+- `2608.15299` — 2026-08-17 — MAPLE: MoE Adaptive Plug-and-play Layer-wise Expert allocation
+- `2608.16072` — 2026-08-17 — Learn What's Left, Not What's Mastered: Saturation Aware Advantage Reweighting
+- `2608.16333` — 2026-08-17 — Step-Level On-Policy Distillation: Interpolating Between On-Policy Distillation and Supervised Fine-Tuning
+- `2608.15062` — 2026-08-17 — RecurrentGPT: Expressive Depth through Recurrent Modulation in Transformers
+- `2608.14191` — 2026-08-17 — KV Cache Compression Through the Lens of Transform Coding
+- `2608.16798` — 2026-08-17 — ClawGym II: Exploring Black-Box RL on Agent Harness
+- `2608.13698` — 2026-08-17 — GRPO Beyond English: A Large-Scale Study of GRPO in Non-English and Multilingual Settings
+- `2608.16553` — 2026-08-17 — STAGE: Controlled Objective Admission for Multi-Preference LLM Alignment
+- `2608.15530` — 2026-08-17 — Why Summaries Turn Neutral: Policy Attribution for Sentiment Drift in Reinforcement Learning from Human Feedback
+- `2608.14828` — 2026-08-17 — MINT: Min-Selection Preference Distillation for Balanced Multi-Objective Alignment
+- `2608.13040` — 2026-08-17 — Latent On-Policy Self-Distillation
+- `2608.12957` — 2026-08-17 — I-SDPO: Instance-Level Adaptive Self-Distillation Policy Optimization
+- `2608.14277` — 2026-08-17 — SimpleOPD: Simple Tokenizer-Agnostic On-Policy Distillation for Long-Context Reasoning
+- `2608.10812` — 2026-08-17 — Reference-Free Post-Training of Open Large Language Models for Multilingual Machine Translation
+- `2608.13721` — 2026-08-17 — Capacity-Dependent Effects of Data Selection for Reasoning
+- `2608.16577` — 2026-08-17 — BabelSteering: Multilingual Safety Alignment via English Steering Vectors
+- `2608.11624` — 2026-08-17 — Learning to Persuade Exposes How Easily LLMs Abandon Correct Beliefs
+- `2608.11573` — 2026-08-17 — Reinforcing Step-level Reasoning for Effective Self-Correction in LLMs
+- `2608.16620` — 2026-08-17 — Palmyra x6 Technical Report: An Agentic, Tool-Use Model Post-Trained via Anchored Supervised Fine-Tuning
+- `2608.15787` — 2026-08-17 — Routing Divergence Is Not Evidence of Behavioral Influence in Same-Weight MoE Self-Distillation
+- `2608.15102` — 2026-08-17 — A Declarative-Procedural Perspective on Expert Routing in Bilingual Mixture-of-Experts Language Models
+- `2608.16671` — 2026-08-17 — Does the LM Head Create a Harmful Gradient Bottleneck? A Causal Test
+- `2608.12218` — 2026-08-17 — Information Abundance Paradox: Long-Context Training Undermines Parametric Knowledge
+- `2608.13925` — 2026-08-17 — CForce: Boosting Parallel Decoding for dLLMs via Consistency Forcing
+- `2608.15351` — 2026-08-17 — Spectral Rank Certification for Foundation Model Adapters
+- `2608.11342` — 2026-08-17 — Weightless Fine-Tuning: Personalizing LLMs via Logit-Space Transport
